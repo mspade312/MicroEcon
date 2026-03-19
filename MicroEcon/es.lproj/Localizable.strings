@@ -1,0 +1,248 @@
+"Consumer Surplus" = "El Excedente Del Consumidor";
+"Industry and Firm Perfect Competition" = "Competencia Perfecta De La Industria Y La Empresa";
+"Monopoly" = "Monopolio";
+"Negative Externalities" = "Externalidades Negativas";
+"Positive Externalities" = "Externalidades Positivas";
+"Price Ceiling" = "Precio Tope";
+"Price Floor" = "Precio Mínimo";
+"Producer Surplus" = "Excedente Del Productor";
+"Production Possibilities Curve/Frontier" = "Posibilidades De Producción Curva/Frontera";
+"Short Run Cost Curves" = "Curvas De Costos A Corto Plazo";
+
+
+"CS = Consumer Surplus \r S = Supply \r D = Demand \r e = Equilibrium \r P = Price \r Q = Quantity " = "CS = El Excedente Del Consumidor \r S = Suministro \r D = Demanda \r e = Equilibrio \r P = Precio \r Q = Cantidad ";
+
+"MC = Marginal Cost \r AC = Average Cost \r e = Equilibrium \r S = Supply \r D = Demand \r P = Price \r Q = Quantity" = "MC = Costo Marginal \r AC = Costo Medio \r e = Equilibrio \r S = Suministro \r D = Demanda \r P = Precio \r Q = Cantidad";
+
+"MC = Marginal Cost \r AC = Average Cost \r MR  = Marginal Revenue \r D = Demand \r P = Price \r Q = Quantity" = "MC = Costo Marginal \r AC = Costo Medio \r MR  = Ingreso Marginal \r D = Demanda \r P = Precio \r Q = Cantidad";
+
+"MSC = Marginal Social Cost \r MPC = Marginal Propensity to Consume \r MSB = Marginal Social Benefit \r P = Price \r Q = Quantity" = "MSC = Costo Social Marginal \r MPC = Propensión Marginal al Consumo \r MSB = Beneficio Social Marginal \r P = Precio \r Q = Cantidad";
+
+"MSC = Marginal Social Cost \r MPC = Marginal Propensity to Consume \r MSB = Marginal Social Benefit \r P = Price \r Q = Quantity" = "MSC = Costo Social Marginal \r MPC = Propensión Marginal al Consumo \r MSB = Beneficio Social Marginal \r P = Precio \r Q = Cantidad";
+
+"C = Price Ceiling \r e = Equilibrium \r S = Supply \r D = Demand \r P = Price \r Q = Quantity" = "C = Precio Tope \r e = Equilibrio \r S = Suministro \r D = Demanda \r P = Precio \r Q = Cantidad";
+
+"F = Price Floor \r e = Equilibrium \r S = Supply \r D = Demand \r P = Price \r Q = Quantity" = "F = Precio Mínimo \r e = Equilibrio \r S = Suministro \r D = Demanda \r P = Precio \r Q = Cantidad";
+
+"PS = Producer Surplus \r S = Supply \r D = Demand \r e = Equilibrium \r P = Price \r Q = Quantity " = "PS = Excedente Del Productor \r S = Suministro \r D = Demanda \r e = Equilibrio \r P = Precio \r Q = Cantidad ";
+
+"A = Underutilization \r B, C, D = Efficient Utilization \r E = Impossible Output" = "A = Subutilización \r B, C, D = Utilización Eficiente \r E = Salida Imposible";
+
+"P = Price \r Q = Quantity \r MC = Marginal Cost \r ATC = Average Total Cost \r AFC = Average Fixed Cost \r AVC = Average Variable Cost" = "P = Precio \r Q = Cantidad \r MC = Costo Marginal \r ATC = Coste Total Medio \r AFC = Costo Fijo Promedio \r AVC = Costo Variable Promedio";
+
+//Key Terms
+
+"Accounting Profit" = "Ganancia Contable";
+"Allocative Efficiency" = "Eficiencia Asignativa";
+"Average Profit" = "Beneficio Medio";
+"Average Profit" = "Beneficio Medio";
+"Average Total Cost" = "Coste Total Medio";
+"Average Variable Cost" = "Costo Cariable Promedio";
+"Budget Constraint" = "Restricción Presupuestaria";
+"Command Economy" = "Economía Dirigida";
+"Consumer Equilibrium" = "Equilibrio Del Consumidor";
+"Consumer Surplus" = "El Excedente Del Consumidor";
+"Copyright" = "Derechos De Autor";
+"Cross-price Elasticity of Demand" = "Elasticidad De La Demanda De Precio Cruzado";
+"Deadweight Loss" = "Pérdida De Peso Muerto";
+"Demand" = "Demanda";
+"Demand Curve" = "Curva De Demanda";
+"Demand Schedule" = "Programa De Demanda";
+"Deregulation" = "Desregulación";
+"Division of Labor" = "División Del Trabajo";
+"Economic Profit" = "Ganancia Económica";
+"Economics" = "Ciencias Económicas";
+"Economic Surplus" = "Excedente Económico";
+"Economies of Scale" = "Economías De Escala";
+"Elastic Demand" = "Demanda Elástica";
+"Elastic Supply" = "Suministro Elástico";
+"Elasticity" = "Elasticidad";
+"Elasticity of Savings" = "Elasticidad De Los Ahorros";
+"Equilibrium" = "Equilibrio";
+"Equilibrium Price" = "Precio De Equilibrio";
+"Equilibrium Quantity" = "Cantidad Equilibrada";
+"Excess Demand" = "Exceso De Demanda";
+"Excess Supply" = "Exceso De Oferta";
+ "Explicit Costs" = "Costos Explícitos";
+ "Exports" = "Exportaciones";
+ "Factors of Production" = "Factores De Producción";
+ "Fiscal Policy" = "La Política Fiscal";
+ "Fixed Cost" = "Costo Fijo";
+ "Fixed Inputs" = "Entradas Fijas";
+ "Fungible" = "Fungible";
+ "Globalization" = "Globalización";
+ "Gross Domestic Product" = "Producto Interno Bruto";
+ "Implicit Costs" = "Costos Implícitos";
+ "Imports" = "Importaciones";
+ "Income Effect" = "Efecto Renta";
+ "Inelastic Demand" = "Demanda Inflexible";
+ "Inelastic Supply" = "Suministro Inelástico";
+ "Inferior Good" = "Buena Inferior";
+ "Infinite Elasticity" = "Elasticidad Infinita";
+ "Intellectual Property" = "Propiedad Intelectual";
+ "Interest Rate" = "Tasa De Interés";
+ "Labor Market" = "Mercado De Trabajo";
+ "Law of Demand" = "Ley De Demanda";
+ "Law of Diminishing Marginal Utility" = "Ley De La Utilidad Marginal Decreciente";
+ "Law of Diminishing Returns" = "Ley De Rendimientos Decrecientes";
+ "Law of Supply" = "Ley De Abastecimiento";
+ "Legal Monopoly" = "Monopolio Legal";
+ "Long-run Average Cost (LRAC) Curve" = "Curva De Costo Promedio A Largo Plazo (LRAC)";
+ "Long-run Equilibrium" = "Equilibrio A Largo Plazo";
+ "Marginal Analysis" = "Analisis Marginal";
+ "Marginal Cost" = "Costo Marginal";
+ "Marginal Product" = "Producto Marginal";
+ "Marginal Profit" = "Beneficio Marginal";
+ "Marginal Revenue" = "Ingreso Marginal";
+ "Marginal Utility" = "Utilidad Marginal";
+ "Market" = "Mercado";
+ "Microeconomics" = "Microeconomía";
+ "Minimum Wage" = "Salario Mínimo";
+ "Monetary Policy" = "La Política Monetaria";
+ "Monopoly" = "Monopolio";
+ "Natural Monopoly" = "Monopolio Natural";
+ "Normal Good" = "Normal Buena";
+ "Normative Statement" = "Declaración Normativa";
+ "Opportunity Cost" = "Costo De Oportunidad";
+ "Opportunity Set" = "Conjunto De Pportunidades";
+ "Patent" = "Patentar";
+ "Perfect Competition" = "Competencia Perfecta";
+ "Predatory Pricing" = "Precios Abusivos";
+ "Price Ceiling" = "Precio Tope";
+ "Price Control" = "Control De Precios";
+ "Price Elasticity" = "Elasticidad De Precio";
+ "Price Elasticity of Demand" = "La Elasticidad Precio De La Demanda";
+ "Price Elasticity of Supply" = "Elasticidad Precio De La Oferta";
+ "Price Floor" = "Precio Mínimo";
+ "Producer Surplus" = "Excedente De La Productora";
+ "Production Possibilities Frontier" = "Frontera De Posibilidades De Producción";
+ "Productive Efficiency" = "Eficiencia Productiva";
+ "Quantity Demanded" = "Cantidad Requerida";
+ "Quantity Supplied" = "Cantidad Abastecida";
+ "Scarcity" = "Escasez";
+ "Shift in Demand" = "Cambio En La Demanda";
+ "Shift in Supply" = "Cambio En La Oferta";
+ "Short-run Average Cost (SRAC) Curve" = "Curva De Costo Promedio A Corto Plazo (SRAC)";
+ "Social Surplus" = "Excedente Social";
+ "Sunk Costs" = "Costos Hundidos";
+ "Supply" = "Suministro";
+ "Supply Curve" = "Curva De Oferta";
+ "Supply Schedule" = "Programa De Suministro";
+ "Surplus" = "Superávit";
+ "Tax Incidence" = "Incidencia Fiscal";
+ "Total Cost" = "Coste Total";
+ "Total Product" = "Producto Total";
+ "Total Surplus" = "Excedente Total";
+ "Total Utility" = "Utilidad Total";
+ "Trademark" = "Marca Comercial";
+ "Unitary Elasticity" = "Elasticidad Unitaria";
+"Usury Laws" = "Leyes De Usura";
+"Variable Cost" = "Coste Variable";
+"Variable Inputs" = "Entradas Variables";
+"Wage Elasticity of Labor Supply" = "Elasticidad Salarial De La Oferta Laboral";
+"Zero Inelasticity" = "Inelasticidad Cero";
+
+//Study Guide
+ "MicroEcon Test 1" = "MicroEcon Prueba 1";
+ "MicroEcon Test 2" = "MicroEcon Prueba 2";
+ "MicroEcon Midterm" = "MicroEcon Mediano Plazo";
+ "MicroEcon Test 3" = "MicroEcon Prueba 3";
+ "MicroEcon Test 4" = "MicroEcon Prueba 4";
+ "MicroEcon Final" = "MicroEcon Final";
+
+//Planner
+ "Planner Week 1" = "Planificador De La Semana 1";
+ "Planner Week 2" = "Planificador De La Semana 2";
+ "Planner Week 3" = "Planificador De La Semana 3";
+ "Planner Week 4" = "Planificador De La Semana 4";
+ "Planner Week 5" = "Planificador De La Semana 5";
+ "Planner Week 6" = "Planificador De La Semana 6";
+ "Planner Week 7" = "Planificador De La Semana 7";
+ "Planner Week 8" = "Planificador De La Semana 8";
+ "Planner Week 9" = "Planificador De La Semana 9";
+ "Planner Week 10" = "Planificador De La Semana 10";
+ "Planner Week 11" = "Planificador De La Semana 11";
+ "Planner Week 12" = "Planificador De La Semana 12";
+ "Planner Week 13" = "Planificador De La Semana 13";
+ "Planner Week 14" = "Planificador De La Semana 14";
+ "Planner Week 15" = "Planificador De La Semana 15";
+ "Planner Week 16" = "Planificador De La Semana 16";
+
+//Formulas
+ "Average Fixed Cost" = "Costo Fijo Promedio";
+ "Average Revenue" = "Ingresos Promedio";
+ "Average Total Cost" = "Coste Total Medio";
+ "Average Total Cost" = "Coste Total Medio";
+ "Average Variable Cost" = "Costo Variable Promedio";
+ "Consumer Surplus" = "El Excedente Del Consumidor";
+ "Cross-price Elasticity of Demand" = "Elasticidad De La Demanda De Precio Cruzado";
+ "Income Elasticity of Demand" = "Elasticidad Renta De La Demanda";
+ "Marginal Cost" = "Costo Marginal";
+ "Marginal Cost" = "Costo Marginal";
+ "Marginal Revenue" = "Ingreso Marginal";
+ "Price Elasticity of Demand" = "La Elasticidad Precio De La Demanda";
+ "Price Elasticity of Supply" = "Elasticidad Precio De La Oferta";
+ "Producer Surplus" = "Excedente De La Productora";
+ "Profit" = "Lucro";
+ "Slope" = "Pendiente";
+ "Total Cost" = "Coste Total";
+ "Total Surplus" = "Excedente Total";
+
+ "AFC = Average Fixed Cost \r TFC = Total Fixed Cost \r Q = Quantity " = "AFC = Costo Fijo Promedio \r TFC = Costo Fijo Total \r Q = Cantidad ";
+ "AR = Average Revenue \r TR = Total Revenue \r Q = Quantity " = "AR = Ingresos Promedio \r TR = Los Ingresos Totales \r Q = Cantidad ";
+ "ATC = Average Total Cost \r TC = Total Cost \r Q = Quantity " = "ATC = Coste Total Medio \r TC = Coste Total \r Q = Cantidad ";
+ "ATC = Average Total Cost \r AFC = Average Fixed Cost \r AVC = Average Variable Cost " = "ATC = Coste Total Medio \r AFC = Costo Fijo Promedio \r AVC = Costo Variable Promedio ";
+ "AVC = Average Variable Cost \r TVC = Total Variable Cost \r Q = Quantity " = "AVC = Costo Variable Promedio \r TVC = Costo Variable Total \r Q = Cantidad ";
+ "CS = Consumer Surplus \r V = Value to Buyers \r P = Amount Paid by Buyers" = "CS = El Excedente Del Consumidor \r V = Valor Para Las Compradores \r P = Monto Pagado Por Los Compradores";
+ "D = Cross P. Elasticity of Demand \r ΔQ = % Δ in Quantity D. of Good 1 \r ΔP = % Δ in the Price of Good 2" = "D = Cross P. Elasticidad De La Demanda \r ΔQ = % Δ En Cantidad D. Del Bien 1 \r ΔP = % Δ En El Precio Del Bien 2";
+ "D = Income Elasticity of Demand \r ΔQ = % Δ in Quantity Demand \r ΔI = % Δ in Income" = "D = Elasticidad Renta De La Demanda \r ΔQ = % Δ En Cantidad Demandada \r ΔI = % Δ En Ingresos";
+ "MC = Marginal Cost \r ΔTC = Change in Total Cost \r ΔQ = Change in Quantity" = "MC = Costo Marginal \r ΔTC = Cambio En El Costo Total \r ΔQ = Cambio De Cantidad";
+ "MC = Marginal Cost \r ΔTVC = Change in Total V.C. \r ΔQ = Change in Quantity " = "MC = Costo Marginal \r ΔTVC = Cambio En El V.C. Total \r ΔQ = Cambio De Cantidad ";
+ "MR = Marginal Revenue \r ΔTR  = Change in Total Revenue \r ΔQ = Change in Quantity " = "MR = Ingreso Marginal \r ΔTR  = Cambio En Los Ingresos Totales \r ΔQ = Cambio De Cantidad ";
+ "D = Price Elasticity of Demand \r ΔQ = % Δ in Quantity Demand \r ΔP = % Δ in Price" = "D = La Elasticidad Precio De La Demanda \r ΔQ = % Δ En Cantidad Demandada \r ΔP = % Δ En Precio";
+ "S = Price Elasticity of Supply \r ΔQ = % Δ in Quantity Supplied \r ΔP = % Δ in Price" = "S = Elasticidad Precio De La Oferta \r ΔQ = % Δ En Cantidad Suministrada \r ΔP = % Δ En Precio";
+ "PS = Producer Surplus \r R = Amount Received by Sellers \r C = Cost of Sellers" = "PS = Excedente De La Productora \r R = Cantidad Recibida Por Las Cendedoras \r C = Costo De Los Vendedores";
+ "P = Profit \r TR = Total Revenue \r TC = Total Cost " = "P = Lucro \r TR = Los Ingresos Totales \r TC = Coste Total ";
+ "S = Slope \r ΔY = Change In Y \r ΔX = Change In X" = "S = Pendiente \r ΔY = Cambio En Y \r ΔX = Cambio En X";
+ "TC = Total Cost \r TFC = Total Fixed Cost \r TVC = Total Variable Cost" = "TC = Coste Total \r TFC = Costo Fijo Total \r TVC = Costo Variable Total";
+ "TS = Total Surplus \r V = Value to Buyers \r C = Cost of Sellers" = "TS = Excedente Total \r V = Valor Para Las Compradores \r C = Costo De Los Vendedores";
+
+//Calculators
+ "Average Fixed Cost" = "Costo Fijo Promedio";
+ "Average Revenue" = "Ingresos Promedio";
+ "Average Total Cost" = "Coste Total Medio";
+ "Average Variable Cost" = "Costo Variable Promedio";
+ "Cross-price Elasticity of Demand" = "Elasticidad De La Demanda De Precio Cruzado";
+ "Income Elasticity of Demand" = "Elasticidad Renta De La Demanda";
+ "Marginal Cost" = "Costo Marginal";
+ "Marginal Cost" = "Costo Marginal";
+ "Marginal Revenue" = "Ingreso Marginal";
+ "Price Elasticity of Demand" = "La Elasticidad Precio De La Demanda";
+ "Price Elasticity of Supply" = "Elasticidad Precio De La Oferta";
+ "Slope" = "Pendiente";
+
+ "Total Fixed Cost" = "Costo Fijo Total";
+ "Total Revenue" = "Los Ingresos Totales";
+ "Total Cost" = "Coste Total";
+ "Total Variable Cost" = "Costo Cariable Total";
+ "% Δ in Quantity D. of Good 1" = "% Δ En Cantidad D. Del Bien 1";
+ "% Δ in Quantity Demand" = "% Δ En Cantidad Demandada";
+ "Change in Total Cost" = "Cambio En El Costo Total";
+ "Change in TVC" = "Cambiar En TVC";
+ "Change in TR" = "Cambiar En TR";
+ "% Δ in Quantity Demand" = "% Δ En Cantidad De Demanda";
+ "% Δ in Quantity Supplied" = "% Δ En Cantidad Suministrada";
+ "Change In Y" = "Cambio En Y";
+
+ "Quantity" = "Cantidad";
+ "Quantity" = "Cantidad";
+ "Quantity" = "Cantidad";
+ "Quantity" = "Cantidad";
+ "% Δ in the Price of Good 2" = "% Δ En El Precio Del Bien 2";
+ "% Δ in Income" = "% Δ En Ingresos";
+ "Change In Quantity" = "Cambiar En Cantidad";
+ "Change In Quantity" = "Cambiar En Cantidad";
+ "Change In Quantity" = "Cambiar En Cantidad";
+ "% Δ in Price" = "% Δ En El Precio";
+ "% Δ in Price" = "% Δ En El Precio";
+ "Change In X" = "Cambiar En X";

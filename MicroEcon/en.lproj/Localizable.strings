@@ -1,0 +1,258 @@
+/* 
+  Localizable.strings
+  MicroEcon
+
+  Created by Michael Spade on 9/10/20.
+  Copyright © 2020 Spade Apps, LLC. All rights reserved.
+*/
+
+//Graph List
+
+"Consumer Surplus" = "Consumer Surplus";
+"Industry and Firm Perfect Competition" = "Industry and Firm Perfect Competition";
+"Monopoly" = "Monopoly";
+"Negative Externalities" = "Negative Externalities";
+"Positive Externalities" = "Positive Externalities";
+"Price Ceiling" = "Price Ceiling";
+"Price Floor" = "Price Floor";
+"Producer Surplus" = "Producer Surplus";
+"Production Possibilities Curve/Frontier" = "Production Possibilities Curve/Frontier";
+"Short Run Cost Curves" = "Short Run Cost Curves";
+
+"CS = Consumer Surplus \r S = Supply \r D = Demand \r e = Equilibrium \r P = Price \r Q = Quantity " = "CS = Consumer Surplus \r S = Supply \r D = Demand \r e = Equilibrium \r P = Price \r Q = Quantity ";
+
+"MC = Marginal Cost \r AC = Average Cost \r e = Equilibrium \r S = Supply \r D = Demand \r P = Price \r Q = Quantity" = "MC = Marginal Cost \r AC = Average Cost \r e = Equilibrium \r S = Supply \r D = Demand \r P = Price \r Q = Quantity";
+
+"MC = Marginal Cost \r AC = Average Cost \r MR  = Marginal Revenue \r D = Demand \r P = Price \r Q = Quantity" = "MC = Marginal Cost \r AC = Average Cost \r MR  = Marginal Revenue \r D = Demand \r P = Price \r Q = Quantity";
+
+"MSC = Marginal Social Cost \r MPC = Marginal Propensity to Consume \r MSB = Marginal Social Benefit \r P = Price \r Q = Quantity" = "MSC = Marginal Social Cost \r MPC = Marginal Propensity to Consume \r MSB = Marginal Social Benefit \r P = Price \r Q = Quantity";
+
+"MSC = Marginal Social Cost \r MPC = Marginal Propensity to Consume \r MSB = Marginal Social Benefit \r P = Price \r Q = Quantity" = "MSC = Marginal Social Cost \r MPC = Marginal Propensity to Consume \r MSB = Marginal Social Benefit \r P = Price \r Q = Quantity";
+
+"C = Price Ceiling \r e = Equilibrium \r S = Supply \r D = Demand \r P = Price \r Q = Quantity" = "C = Price Ceiling \r e = Equilibrium \r S = Supply \r D = Demand \r P = Price \r Q = Quantity";
+
+"F = Price Floor \r e = Equilibrium \r S = Supply \r D = Demand \r P = Price \r Q = Quantity" = "F = Price Floor \r e = Equilibrium \r S = Supply \r D = Demand \r P = Price \r Q = Quantity";
+
+"PS = Producer Surplus \r S = Supply \r D = Demand \r e = Equilibrium \r P = Price \r Q = Quantity " = "PS = Producer Surplus \r S = Supply \r D = Demand \r e = Equilibrium \r P = Price \r Q = Quantity ";
+
+"A = Underutilization \r B, C, D = Efficient Utilization \r E = Impossible Output" = "A = Underutilization \r B, C, D = Efficient Utilization \r E = Impossible Output";
+
+"P = Price \r Q = Quantity \r MC = Marginal Cost \r ATC = Average Total Cost \r AFC = Average Fixed Cost \r AVC = Average Variable Cost" = "P = Price \r Q = Quantity \r MC = Marginal Cost \r ATC = Average Total Cost \r AFC = Average Fixed Cost \r AVC = Average Variable Cost";
+
+//Key Terms
+
+"Accounting Profit" = "Accounting Profit";
+"Allocative Efficiency" = "Allocative Efficiency";
+"Average Profit" = "Average Profit";
+"Average Profit" = "Average Profit";
+"Average Total Cost" = "Average Total Cost";
+"Average Variable Cost" = "Average Variable Cost";
+"Budget Constraint" = "Budget Constraint";
+"Command Economy" = "Command Economy";
+"Consumer Equilibrium" = "Consumer Equilibrium";
+"Consumer Surplus" = "Consumer Surplus";
+"Copyright" = "Copyright";
+"Cross-price Elasticity of Demand" = "Cross-price Elasticity of Demand";
+"Deadweight Loss" = "Deadweight Loss";
+"Demand" = "Demand";
+"Demand Curve" = "Demand Curve";
+"Demand Schedule" = "Demand Schedule";
+"Deregulation" = "Deregulation";
+"Division of Labor" = "Division of Labor";
+"Economic Profit" = "Economic Profit";
+"Economics" = "Economics";
+"Economic Surplus" = "Economic Surplus";
+"Economies of Scale" = "Economies of Scale";
+"Elastic Demand" = "Elastic Demand";
+"Elastic Supply" = "Elastic Supply";
+"Elasticity" = "Elasticity";
+"Elasticity of Savings" = "Elasticity of Savings";
+"Equilibrium" = "Equilibrium";
+"Equilibrium Price" = "Equilibrium Price";
+"Equilibrium Quantity" = "Equilibrium Quantity";
+"Excess Demand" = "Excess Demand";
+"Excess Supply" = "Excess Supply";
+ "Explicit Costs" = "Explicit Costs";
+ "Exports" = "Exports";
+ "Factors of Production" = "Factors of Production";
+ "Fiscal Policy" = "Fiscal Policy";
+ "Fixed Cost" = "Fixed Cost";
+ "Fixed Inputs" = "Fixed Inputs";
+ "Fungible" = "Fungible";
+ "Globalization" = "Globalization";
+ "Gross Domestic Product" = "Gross Domestic Product";
+ "Implicit Costs" = "Implicit Costs";
+ "Imports" = "Imports";
+ "Income Effect" = "Income Effect";
+ "Inelastic Demand" = "Inelastic Demand";
+ "Inelastic Supply" = "Inelastic Supply";
+ "Inferior Good" = "Inferior Good";
+ "Infinite Elasticity" = "Infinite Elasticity";
+ "Intellectual Property" = "Intellectual Property";
+ "Interest Rate" = "Interest Rate";
+ "Labor Market" = "Labor Market";
+ "Law of Demand" = "Law of Demand";
+ "Law of Diminishing Marginal Utility" = "Law of Diminishing Marginal Utility";
+ "Law of Diminishing Returns" = "Law of Diminishing Returns";
+ "Law of Supply" = "Law of Supply";
+ "Legal Monopoly" = "Legal Monopoly";
+ "Long-run Average Cost (LRAC) Curve" = "Long-run Average Cost (LRAC) Curve";
+ "Long-run Equilibrium" = "Long-run Equilibrium";
+ "Marginal Analysis" = "Marginal Analysis";
+ "Marginal Cost" = "Marginal Cost";
+ "Marginal Product" = "Marginal Product";
+ "Marginal Profit" = "Marginal Profit";
+ "Marginal Revenue" = "Marginal Revenue";
+ "Marginal Utility" = "Marginal Utility";
+ "Market" = "Market";
+ "Microeconomics" = "Microeconomics";
+ "Minimum Wage" = "Minimum Wage";
+ "Monetary Policy" = "Monetary Policy";
+ "Monopoly" = "Monopoly";
+ "Natural Monopoly" = "Natural Monopoly";
+ "Normal Good" = "Normal Good";
+ "Normative Statement" = "Normative Statement";
+ "Opportunity Cost" = "Opportunity Cost";
+ "Opportunity Set" = "Opportunity Set";
+ "Patent" = "Patent";
+ "Perfect Competition" = "Perfect Competition";
+ "Predatory Pricing" = "Predatory Pricing";
+ "Price Ceiling" = "Price Ceiling";
+ "Price Control" = "Price Control";
+ "Price Elasticity" = "Price Elasticity";
+ "Price Elasticity of Demand" = "Price Elasticity of Demand";
+ "Price Elasticity of Supply" = "Price Elasticity of Supply";
+ "Price Floor" = "Price Floor";
+ "Producer Surplus" = "Producer Surplus";
+ "Production Possibilities Frontier" = "Production Possibilities Frontier";
+ "Productive Efficiency" = "Productive Efficiency";
+ "Quantity Demanded" = "Quantity Demanded";
+ "Quantity Supplied" = "Quantity Supplied";
+ "Scarcity" = "Scarcity";
+ "Shift in Demand" = "Shift in Demand";
+ "Shift in Supply" = "Shift in Supply";
+ "Short-run Average Cost (SRAC) Curve" = "Short-run Average Cost (SRAC) Curve";
+ "Social Surplus" = "Social Surplus";
+ "Sunk Costs" = "Sunk Costs";
+ "Supply" = "Supply";
+ "Supply Curve" = "Supply Curve";
+ "Supply Schedule" = "Supply Schedule";
+ "Surplus" = "Surplus";
+ "Tax Incidence" = "Tax Incidence";
+ "Total Cost" = "Total Cost";
+ "Total Product" = "Total Product";
+ "Total Surplus" = "Total Surplus";
+ "Total Utility" = "Total Utility";
+ "Trademark" = "Trademark";
+ "Unitary Elasticity" = "Unitary Elasticity";
+"Usury Laws" = "Usury Laws";
+"Variable Cost" = "Variable Cost";
+"Variable Inputs" = "Variable Inputs";
+"Wage Elasticity of Labor Supply" = "Wage Elasticity of Labor Supply";
+"Zero Inelasticity" = "Zero Inelasticity";
+
+//Study Guide
+ "MicroEcon Test 1" = "MicroEcon Test 1";
+ "MicroEcon Test 2" = "MicroEcon Test 2";
+ "MicroEcon Midterm" = "MicroEcon Midterm";
+ "MicroEcon Test 3" = "MicroEcon Test 3";
+ "MicroEcon Test 4" = "MicroEcon Test 4";
+ "MicroEcon Final" = "MicroEcon Final";
+
+//Planner
+"Planner Week 1" = "Planner Week 1";
+"Planner Week 2" = "Planner Week 2";
+"Planner Week 3" = "Planner Week 3";
+"Planner Week 4" = "Planner Week 4";
+"Planner Week 5" = "Planner Week 5";
+"Planner Week 6" = "Planner Week 6";
+"Planner Week 7" = "Planner Week 7";
+"Planner Week 8" = "Planner Week 8";
+"Planner Week 9" = "Planner Week 9";
+"Planner Week 10" = "Planner Week 10";
+"Planner Week 11" = "Planner Week 11";
+"Planner Week 12" = "Planner Week 12";
+"Planner Week 13" = "Planner Week 13";
+"Planner Week 14" = "Planner Week 14";
+"Planner Week 15" = "Planner Week 15";
+"Planner Week 16" = "Planner Week 16";
+
+//Formulas
+ "Average Fixed Cost" = "Average Fixed Cost";
+ "Average Revenue" = "Average Revenue";
+ "Average Total Cost" = "Average Total Cost";
+ "Average Total Cost" = "Average Total Cost";
+ "Average Variable Cost" = "Average Variable Cost";
+ "Consumer Surplus" = "Consumer Surplus";
+ "Cross-price Elasticity of Demand" = "Cross-price Elasticity of Demand";
+ "Income Elasticity of Demand" = "Income Elasticity of Demand";
+ "Marginal Cost" = "Marginal Cost";
+ "Marginal Cost" = "Marginal Cost";
+ "Marginal Revenue" = "Marginal Revenue";
+ "Price Elasticity of Demand" = "Price Elasticity of Demand";
+ "Price Elasticity of Supply" = "Price Elasticity of Supply";
+ "Producer Surplus" = "Producer Surplus";
+ "Profit" = "Profit";
+ "Slope" = "Slope";
+ "Total Cost" = "Total Cost";
+ "Total Surplus" = "Total Surplus";
+
+ "AFC = Average Fixed Cost \r TFC = Total Fixed Cost \r Q = Quantity " = "AFC = Average Fixed Cost \r TFC = Total Fixed Cost \r Q = Quantity ";
+ "AR = Average Revenue \r TR = Total Revenue \r Q = Quantity " = "AR = Average Revenue \r TR = Total Revenue \r Q = Quantity ";
+ "ATC = Average Total Cost \r TC = Total Cost \r Q = Quantity " = "ATC = Average Total Cost \r TC = Total Cost \r Q = Quantity ";
+ "ATC = Average Total Cost \r AFC = Average Fixed Cost \r AVC = Average Variable Cost " = "ATC = Average Total Cost \r AFC = Average Fixed Cost \r AVC = Average Variable Cost ";
+ "AVC = Average Variable Cost \r TVC = Total Variable Cost \r Q = Quantity " = "AVC = Average Variable Cost \r TVC = Total Variable Cost \r Q = Quantity ";
+ "CS = Consumer Surplus \r V = Value to Buyers \r P = Amount Paid by Buyers" = "CS = Consumer Surplus \r V = Value to Buyers \r P = Amount Paid by Buyers";
+ "D = Cross P. Elasticity of Demand \r ΔQ = % Δ in Quantity D. of Good 1 \r ΔP = % Δ in the Price of Good 2" = "D = Cross P. Elasticity of Demand \r ΔQ = % Δ in Quantity D. of Good 1 \r ΔP = % Δ in the Price of Good 2";
+ "D = Income Elasticity of Demand \r ΔQ = % Δ in Quantity Demand \r ΔI = % Δ in Income" = "D = Income Elasticity of Demand \r ΔQ = % Δ in Quantity Demand \r ΔI = % Δ in Income";
+ "MC = Marginal Cost \r ΔTC = Change in Total Cost \r ΔQ = Change in Quantity" = "MC = Marginal Cost \r ΔTC = Change in Total Cost \r ΔQ = Change in Quantity";
+ "MC = Marginal Cost \r ΔTVC = Change in Total V.C. \r ΔQ = Change in Quantity " = "MC = Marginal Cost \r ΔTVC = Change in Total V.C. \r ΔQ = Change in Quantity ";
+ "MR = Marginal Revenue \r ΔTR  = Change in Total Revenue \r ΔQ = Change in Quantity " = "MR = Marginal Revenue \r ΔTR  = Change in Total Revenue \r ΔQ = Change in Quantity ";
+ "D = Price Elasticity of Demand \r ΔQ = % Δ in Quantity Demand \r ΔP = % Δ in Price" = "D = Price Elasticity of Demand \r ΔQ = % Δ in Quantity Demand \r ΔP = % Δ in Price";
+ "S = Price Elasticity of Supply \r ΔQ = % Δ in Quantity Supplied \r ΔP = % Δ in Price" = "S = Price Elasticity of Supply \r ΔQ = % Δ in Quantity Supplied \r ΔP = % Δ in Price";
+ "PS = Producer Surplus \r R = Amount Received by Sellers \r C = Cost of Sellers" = "PS = Producer Surplus \r R = Amount Received by Sellers \r C = Cost of Sellers";
+ "P = Profit \r TR = Total Revenue \r TC = Total Cost " = "P = Profit \r TR = Total Revenue \r TC = Total Cost ";
+ "S = Slope \r ΔY = Change In Y \r ΔX = Change In X" = "S = Slope \r ΔY = Change In Y \r ΔX = Change In X";
+ "TC = Total Cost \r TFC = Total Fixed Cost \r TVC = Total Variable Cost" = "TC = Total Cost \r TFC = Total Fixed Cost \r TVC = Total Variable Cost";
+ "TS = Total Surplus \r V = Value to Buyers \r C = Cost of Sellers" = "TS = Total Surplus \r V = Value to Buyers \r C = Cost of Sellers";
+
+//Calculators
+ "Average Fixed Cost" = "Average Fixed Cost";
+ "Average Revenue" = "Average Revenue";
+ "Average Total Cost" = "Average Total Cost";
+ "Average Variable Cost" = "Average Variable Cost";
+ "Cross-price Elasticity of Demand" = "Cross-price Elasticity of Demand";
+ "Income Elasticity of Demand" = "Income Elasticity of Demand";
+ "Marginal Cost" = "Marginal Cost";
+ "Marginal Cost" = "Marginal Cost";
+ "Marginal Revenue" = "Marginal Revenue";
+ "Price Elasticity of Demand" = "Price Elasticity of Demand";
+ "Price Elasticity of Supply" = "Price Elasticity of Supply";
+ "Slope" = "Slope";
+
+ "Total Fixed Cost" = "Total Fixed Cost";
+ "Total Revenue" = "Total Revenue";
+ "Total Cost" = "Total Cost";
+ "Total Variable Cost" = "Total Variable Cost";
+ "% Δ in Quantity D. of Good 1" = "% Δ in Quantity D. of Good 1";
+ "% Δ in Quantity Demand" = "% Δ in Quantity Demand";
+ "Change in Total Cost" = "Change in Total Cost";
+ "Change in TVC" = "Change in TVC";
+ "Change in TR" = "Change in TR";
+ "% Δ in Quantity Demand" = "% Δ in Quantity Demand";
+ "% Δ in Quantity Supplied" = "% Δ in Quantity Supplied";
+ "Change In Y" = "Change In Y";
+
+ "Quantity" = "Quantity";
+ "Quantity" = "Quantity";
+ "Quantity" = "Quantity";
+ "Quantity" = "Quantity";
+ "% Δ in the Price of Good 2" = "% Δ in the Price of Good 2";
+ "% Δ in Income" = "% Δ in Income";
+ "Change In Quantity" = "Change In Quantity";
+ "Change In Quantity" = "Change In Quantity";
+ "Change In Quantity" = "Change In Quantity";
+ "% Δ in Price" = "% Δ in Price";
+ "% Δ in Price" = "% Δ in Price";
+ "Change In X" = "Change In X";
+

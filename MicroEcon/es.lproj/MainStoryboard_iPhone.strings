@@ -1,0 +1,237 @@
+
+/* Class = "UINavigationItem"; title = "Planner"; ObjectID = "08o-rq-3gf"; */
+"08o-rq-3gf.title" = "Planificador";
+
+/* Class = "UITabBarItem"; title = "Planner"; ObjectID = "0uR-p8-vM0"; */
+"0uR-p8-vM0.title" = "Planificador";
+
+/* Class = "UIButton"; normalTitle = "TUE"; ObjectID = "1EU-je-WhC"; */
+"1EU-je-WhC.normalTitle" = "MAR";
+
+/* Class = "UIButton"; normalTitle = "WED"; ObjectID = "1F1-q9-m2h"; */
+"1F1-q9-m2h.normalTitle" = "MIE";
+
+/* Class = "UILabel"; text = "Cross-price Elasticity of Demand"; ObjectID = "1UP-Fh-H8f"; */
+"1UP-Fh-H8f.text" = "Elasticidad de la demanda de precio cruzado";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "2v9-Gi-7fQ"; */
+"2v9-Gi-7fQ.text" = "Título";
+
+/* Class = "UINavigationItem"; title = "Notebook"; ObjectID = "3Jn-TJ-K9l"; */
+"3Jn-TJ-K9l.title" = "Cuaderno";
+
+/* Class = "UINavigationItem"; title = "Remove Ads"; ObjectID = "4Zo-Id-9VS"; */
+"4Zo-Id-9VS.title" = "Quitar Anuncios";
+
+/* Class = "UIButton"; normalTitle = "FRI"; ObjectID = "5Qb-3i-sGk"; */
+"5Qb-3i-sGk.normalTitle" = "VIE";
+
+/* Class = "UINavigationItem"; title = "Study Guide Title"; ObjectID = "61R-09-wdn"; */
+"61R-09-wdn.title" = "Título De La Guía De Estudio";
+
+/* Class = "UITextField"; placeholder = "Document Title"; ObjectID = "7vS-fv-pqD"; */
+"7vS-fv-pqD.placeholder" = "Titulo Del Documento";
+
+/* Class = "UILabel"; text = "Cross-price Elasticity of Demand"; ObjectID = "8Oz-Xg-hbB"; */
+"8Oz-Xg-hbB.text" = "Elasticidad De La Demanda De Precio Cruzado";
+
+/* Class = "UITabBarItem"; title = "Graphs"; ObjectID = "9Kd-qR-ML7"; */
+"9Kd-qR-ML7.title" = "Gráficos";
+
+/* Class = "UINavigationItem"; title = "Study Guide"; ObjectID = "AJ4-Vw-Hvc"; */
+"AJ4-Vw-Hvc.title" = "Guía De Estudio";
+
+/* Class = "UIBarButtonItem"; title = "B"; ObjectID = "AeS-Jq-yUI"; */
+"AeS-Jq-yUI.title" = "B";
+
+/* Class = "UINavigationItem"; title = "Key Terms"; ObjectID = "ByW-ze-Tzo"; */
+"ByW-ze-Tzo.title" = "Términos Clave";
+
+/* Class = "UITextView"; text = "Formula Description"; ObjectID = "CRz-sg-HI3"; */
+"CRz-sg-HI3.text" = "Descripción De La Fórmula";
+
+/* Class = "UILabel"; text = "Question / Topic"; ObjectID = "D8P-LW-7si"; */
+"D8P-LW-7si.text" = "Pregunta / Tema";
+
+/* Class = "UIBarButtonItem"; title = "12"; ObjectID = "D8U-o6-0cL"; */
+"D8U-o6-0cL.title" = "12";
+
+/* Class = "UITextView"; text = "Formula Description"; ObjectID = "DV0-lh-NXD"; */
+"DV0-lh-NXD.text" = "Descripción De La Fórmula";
+
+/* Class = "UILabel"; text = "Cross-price Elasticity of Demand"; ObjectID = "EZw-ON-8aO"; */
+"EZw-ON-8aO.text" = "Elasticidad De La Demanda De Precio Cruzado";
+
+/* Class = "UIButton"; normalTitle = "THU"; ObjectID = "Egp-cU-aEH"; */
+"Egp-cU-aEH.normalTitle" = "JUE";
+
+/* Class = "UILabel"; text = "This is my answer"; ObjectID = "GEx-ZG-6Yd"; */
+"GEx-ZG-6Yd.text" = "Esta es mi respuesta";
+
+/* Class = "UINavigationItem"; title = "InPro"; ObjectID = "HHG-cW-vvc"; */
+"HHG-cW-vvc.title" = "InPro";
+
+/* Class = "UINavigationItem"; title = "Graphs"; ObjectID = "MJS-hx-eU2"; */
+"MJS-hx-eU2.title" = "Gráficos";
+
+/* Class = "UINavigationItem"; title = "Notebook"; ObjectID = "Mi1-ls-5RK"; */
+"Mi1-ls-5RK.title" = "Cuaderno";
+
+/* Class = "UITextView"; text = "This is where the answer to the topic of the question goes. It will have 4 lines of text for options. I will keep writing things to prove I dont need a text view. Ok lets keep it going. So I can max it out."; ObjectID = "N6E-ly-nFN"; */
+"N6E-ly-nFN.text" = "Aquí es donde va la respuesta al tema de la pregunta. Tendrá 4 líneas de texto para las opciones. Seguiré escribiendo cosas para demostrar que no necesito una vista de texto. Ok, sigamos adelante. Entonces puedo maximizarlo.";
+
+/* Class = "UITabBarItem"; title = "Formulas"; ObjectID = "Ofk-7G-eLy"; */
+"Ofk-7G-eLy.title" = "Fórmulas";
+
+/* Class = "UILabel"; text = "Text Label 4"; ObjectID = "PGA-ey-I6i"; */
+"PGA-ey-I6i.text" = "Etiqueta De Texto 4";
+
+/* Class = "UILabel"; text = "Text Label 3"; ObjectID = "PIv-jK-6cg"; */
+"PIv-jK-6cg.text" = "Etiqueta De Texto 3";
+
+/* Class = "UITabBarItem"; title = "Calculators"; ObjectID = "RZO-cI-5WT"; */
+"RZO-cI-5WT.title" = "Calculadoras";
+
+/* Class = "UINavigationItem"; title = "Edit Question"; ObjectID = "SmF-S3-Hhe"; */
+"SmF-S3-Hhe.title" = "Editar Pregunta";
+
+/* Class = "UIButton"; normalTitle = "MON"; ObjectID = "Str-u7-NXL"; */
+"Str-u7-NXL.normalTitle" = "LUN";
+
+/* Class = "UILabel"; text = "This is where I am writing my question?"; ObjectID = "UIf-sy-Mch"; */
+"UIf-sy-Mch.text" = "Aquí es donde estoy escribiendo mi pregunta?";
+
+/* Class = "UINavigationItem"; title = "Formulas"; ObjectID = "UiW-ah-eYE"; */
+"UiW-ah-eYE.title" = "Fórmulas";
+
+/* Class = "UINavigationItem"; title = "Formulas"; ObjectID = "Uin-Rq-pf7"; */
+"Uin-Rq-pf7.title" = "Fórmulas";
+
+/* Class = "UILabel"; text = "Text Label 1"; ObjectID = "UoS-c3-sh5"; */
+"UoS-c3-sh5.text" = "Etiqueta De Texto 1";
+
+/* Class = "UINavigationItem"; title = "Settings"; ObjectID = "VEI-S7-bfF"; */
+"VEI-S7-bfF.title" = "Configuraciones";
+
+/* Class = "UISegmentedControl"; WwM-px-1pG.segmentTitles[0] = "Question"; ObjectID = "WwM-px-1pG"; */
+"WwM-px-1pG.segmentTitles[0]" = "Pregunta";
+
+/* Class = "UISegmentedControl"; WwM-px-1pG.segmentTitles[1] = "Answer"; ObjectID = "WwM-px-1pG"; */
+"WwM-px-1pG.segmentTitles[1]" = "Responder";
+
+/* Class = "UITextView"; text = "This is where the answer to the topic of the question goes. It will have 4 lines of text for options. I will keep writing things to prove I dont need a text view. Ok lets keep it going. So I can max it out."; ObjectID = "Y6W-rc-cud"; */
+"Y6W-rc-cud.text" = "Aquí es donde va la respuesta al tema de la pregunta. Tendrá 4 líneas de texto para las opciones. Seguiré escribiendo cosas para demostrar que no necesito una vista de texto. Ok, sigamos adelante. Entonces puedo maximizarlo.";
+
+/* Class = "UIBarButtonItem"; title = "B"; ObjectID = "YBt-8y-4Bv"; */
+"YBt-8y-4Bv.title" = "B";
+
+/* Class = "UINavigationItem"; title = "Notebook"; ObjectID = "a6E-Ny-6ll"; */
+"a6E-Ny-6ll.title" = "Cuaderno";
+
+/* Class = "UIBarButtonItem"; title = "I"; ObjectID = "aUt-dP-qa9"; */
+"aUt-dP-qa9.title" = "I";
+
+/* Class = "UIButton"; normalTitle = "SUN"; ObjectID = "b5P-Kn-mLi"; */
+"b5P-Kn-mLi.normalTitle" = "DOM";
+
+/* Class = "UINavigationItem"; title = "Week #"; ObjectID = "b5m-0r-AcN"; */
+"b5m-0r-AcN.title" = "Semana #";
+
+/* Class = "UIBarButtonItem"; title = "I"; ObjectID = "b6w-kC-xNd"; */
+"b6w-kC-xNd.title" = "I";
+
+/* Class = "UILabel"; text = "Cross-price Elasticity of Demand"; ObjectID = "cbX-Pz-JUB"; */
+"cbX-Pz-JUB.text" = "Elasticidad De La Demanda De Precio Cruzado";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "ceR-yV-q9i"; */
+"ceR-yV-q9i.text" = "Título";
+
+/* Class = "UINavigationItem"; title = "Add Question"; ObjectID = "d8J-kO-evM"; */
+"d8J-kO-evM.title" = "Agregar Pregunta";
+
+/* Class = "UILabel"; text = "Question / Topic"; ObjectID = "dWH-dP-Uji"; */
+"dWH-dP-Uji.text" = "Pregunta / Tema";
+
+/* Class = "UILabel"; text = "Total Text Label"; ObjectID = "e72-XZ-9E9"; */
+"e72-XZ-9E9.text" = "Etiqueta De Texto Total";
+
+/* Class = "UILabel"; text = "Cross-price Elasticity of Demand"; ObjectID = "eub-g4-xko"; */
+"eub-g4-xko.text" = "Elasticidad De La Demanda De Precio Cruzado";
+
+/* Class = "UILabel"; text = "Date"; ObjectID = "fRP-6a-mcE"; */
+"fRP-6a-mcE.text" = "Fecha";
+
+/* Class = "UILabel"; text = "Text Label 5"; ObjectID = "g3v-n7-jRF"; */
+"g3v-n7-jRF.text" = "Etiqueta De Texto 5";
+
+/* Class = "UIBarButtonItem"; title = "12"; ObjectID = "j9P-Pk-OPj"; */
+"j9P-Pk-OPj.title" = "12";
+
+/* Class = "UINavigationItem"; title = "Graphs"; ObjectID = "kGw-Kx-PhI"; */
+"kGw-Kx-PhI.title" = "Gráficos";
+
+/* Class = "UIBarButtonItem"; title = "U"; ObjectID = "kTs-ay-rIH"; */
+"kTs-ay-rIH.title" = "U";
+
+/* Class = "UINavigationItem"; title = "Calculators"; ObjectID = "lDe-hT-zja"; */
+"lDe-hT-zja.title" = "Calculadoras";
+
+/* Class = "UIButton"; normalTitle = "SAT"; ObjectID = "lqI-7s-Ioz"; */
+"lqI-7s-Ioz.normalTitle" = "SÁB";
+
+/* Class = "UITabBarItem"; title = "Study Guide"; ObjectID = "lrA-Ly-aPU"; */
+"lrA-Ly-aPU.title" = "Guía De Estudio";
+
+/* Class = "UITabBarItem"; title = "Notebook"; ObjectID = "mdV-rT-LQ4"; */
+"mdV-rT-LQ4.title" = "Cuaderno";
+
+/* Class = "UILabel"; text = "Cross-price Elasticity of Demand"; ObjectID = "nNF-Au-pos"; */
+"nNF-Au-pos.text" = "Elasticidad De La Demanda De Precio Cruzado";
+
+/* Class = "UINavigationItem"; title = "Calculators"; ObjectID = "oVE-ev-TDr"; */
+"oVE-ev-TDr.title" = "Calculadoras";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "pOy-xR-DOR"; */
+"pOy-xR-DOR.title" = "Articulo";
+
+/* Class = "UILabel"; text = "Subtitle"; ObjectID = "peX-f3-F12"; */
+"peX-f3-F12.text" = "Subtitular";
+
+/* Class = "UIBarButtonItem"; title = "Fonts"; ObjectID = "pr8-Qk-9RM"; */
+"pr8-Qk-9RM.title" = "Fuentes";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "r6x-aM-jph"; */
+"r6x-aM-jph.title" = "Articulo";
+
+/* Class = "UITabBarItem"; title = "Key Terms"; ObjectID = "rWa-xQ-um5"; */
+"rWa-xQ-um5.title" = "Términos Clave";
+
+/* Class = "UIBarButtonItem"; title = "Fonts"; ObjectID = "ruG-AF-wk9"; */
+"ruG-AF-wk9.title" = "Fuentes";
+
+/* Class = "UILabel"; text = "Cross-price Elasticity of Demand"; ObjectID = "t0K-cf-3tr"; */
+"t0K-cf-3tr.text" = "Elasticidad De La Demanda De Precio Cruzado";
+
+/* Class = "UILabel"; text = "DAY"; ObjectID = "txa-ze-qlZ"; */
+"txa-ze-qlZ.text" = "DÍA";
+
+/* Class = "UITextField"; placeholder = "Document Title"; ObjectID = "ua8-L2-Irt"; */
+"ua8-L2-Irt.placeholder" = "Titulo Del Documento";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "uzg-tp-aBc"; */
+"uzg-tp-aBc.title" = "Articulo";
+
+/* Class = "UILabel"; text = "Formula"; ObjectID = "vSn-I0-xi0"; */
+"vSn-I0-xi0.text" = "Fórmula";
+
+/* Class = "UILabel"; text = "Answer"; ObjectID = "vit-bc-9SD"; */
+"vit-bc-9SD.text" = "Responder";
+
+/* Class = "UIBarButtonItem"; title = "U"; ObjectID = "xXs-EW-vyq"; */
+"xXs-EW-vyq.title" = "U";
+
+/* Class = "UILabel"; text = "Answer"; ObjectID = "xnK-hq-Vkn"; */
+"xnK-hq-Vkn.text" = "Responder";
+
+/* Class = "UILabel"; text = "Text Label 2"; ObjectID = "yQf-i5-BPU"; */
+"yQf-i5-BPU.text" = "Etiqueta De Texto 2";

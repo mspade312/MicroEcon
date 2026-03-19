@@ -1,0 +1,809 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C939299621AB06D200AC9DBF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C939299521AB06D200AC9DBF /* LaunchScreen.storyboard */; };
+		C94863501D0AFF23004D126B /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C948634F1D0AFF23004D126B /* Images.xcassets */; };
+		C94B55951C4F452000030438 /* PlannerCell.m in Sources */ = {isa = PBXBuildFile; fileRef = C94B55941C4F452000030438 /* PlannerCell.m */; };
+		C94B55B21C506E9600030438 /* FormulaCell.m in Sources */ = {isa = PBXBuildFile; fileRef = C94B55B11C506E9600030438 /* FormulaCell.m */; };
+		C94B55C11C527CAB00030438 /* CalculatorCell.m in Sources */ = {isa = PBXBuildFile; fileRef = C94B55C01C527CAB00030438 /* CalculatorCell.m */; };
+		C958CEB32294A31E0042A091 /* KTListView.m in Sources */ = {isa = PBXBuildFile; fileRef = C958CEB22294A31E0042A091 /* KTListView.m */; };
+		C958CEBB2294A35D0042A091 /* GraphListController.m in Sources */ = {isa = PBXBuildFile; fileRef = C958CEBA2294A35D0042A091 /* GraphListController.m */; };
+		C958CEBE2294A36D0042A091 /* DetailGraphController.m in Sources */ = {isa = PBXBuildFile; fileRef = C958CEBD2294A36D0042A091 /* DetailGraphController.m */; };
+		C958CEC32294A5150042A091 /* Notes+CoreDataClass.m in Sources */ = {isa = PBXBuildFile; fileRef = C958CEC02294A5150042A091 /* Notes+CoreDataClass.m */; };
+		C958CEC42294A5150042A091 /* Notes+CoreDataProperties.m in Sources */ = {isa = PBXBuildFile; fileRef = C958CEC22294A5150042A091 /* Notes+CoreDataProperties.m */; };
+		C958CED222965A700042A091 /* InAppCommon.m in Sources */ = {isa = PBXBuildFile; fileRef = C958CED122965A700042A091 /* InAppCommon.m */; };
+		C958CEDC22965AA40042A091 /* NoAdInApp.m in Sources */ = {isa = PBXBuildFile; fileRef = C958CEDB22965AA40042A091 /* NoAdInApp.m */; };
+		C958CEE522965AD00042A091 /* InAppController.m in Sources */ = {isa = PBXBuildFile; fileRef = C958CEE422965AD00042A091 /* InAppController.m */; };
+		C95BAD762495C25D00A7A9FB /* GoogleMobileAds.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C95BAD752495C25D00A7A9FB /* GoogleMobileAds.framework */; };
+		C95BED991E35961100476A5B /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C95BED981E35961100476A5B /* QuartzCore.framework */; };
+		C99877ED250A7428003DB1B7 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = C99877EF250A7428003DB1B7 /* Localizable.strings */; };
+		C99B0EF11A1AA279000AF725 /* NoteCell.m in Sources */ = {isa = PBXBuildFile; fileRef = C99B0EF01A1AA279000AF725 /* NoteCell.m */; };
+		C9AE5EBA1717667900B54C88 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C9AE5EB91717667800B54C88 /* UIKit.framework */; };
+		C9AE5EBC1717667900B54C88 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C9AE5EBB1717667900B54C88 /* Foundation.framework */; };
+		C9AE5EC41717667900B54C88 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5EC21717667900B54C88 /* InfoPlist.strings */; };
+		C9AE5EC61717667900B54C88 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5EC51717667900B54C88 /* main.m */; };
+		C9AE5ECA1717667900B54C88 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5EC91717667900B54C88 /* AppDelegate.m */; };
+		C9AE5ECC1717667900B54C88 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5ECB1717667900B54C88 /* Default.png */; };
+		C9AE5ECE1717667900B54C88 /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5ECD1717667900B54C88 /* Default@2x.png */; };
+		C9AE5ED01717667900B54C88 /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5ECF1717667900B54C88 /* Default-568h@2x.png */; };
+		C9AE5ED31717667900B54C88 /* MainStoryboard_iPhone.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5ED11717667900B54C88 /* MainStoryboard_iPhone.storyboard */; };
+		C9AE5ED61717667900B54C88 /* MainStoryboard_iPad.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5ED41717667900B54C88 /* MainStoryboard_iPad.storyboard */; };
+		C9AE5ED91717667900B54C88 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5ED81717667900B54C88 /* ViewController.m */; };
+		C9AE5EE31718558C00B54C88 /* FormulaListController.m in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5EE21718558C00B54C88 /* FormulaListController.m */; };
+		C9AE5EE61718559E00B54C88 /* DetailFormulaController.m in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5EE51718559E00B54C88 /* DetailFormulaController.m */; };
+		C9AE5EE9171855E300B54C88 /* CalculatorListController.m in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5EE8171855E300B54C88 /* CalculatorListController.m */; };
+		C9AE5EEC171855F300B54C88 /* DetailCalculatorController.m in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5EEB171855F300B54C88 /* DetailCalculatorController.m */; };
+		C9AE5EF0171C6FD200B54C88 /* leftArrow.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5EEE171C6FD200B54C88 /* leftArrow.png */; };
+		C9AE5EF1171C6FD200B54C88 /* rightArrow.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5EEF171C6FD200B54C88 /* rightArrow.png */; };
+		C9AE5EF3171C724100B54C88 /* Calculator.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5EF2171C724100B54C88 /* Calculator.png */; };
+		C9AE5EF5171C729000B54C88 /* paper3.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5EF4171C729000B54C88 /* paper3.png */; };
+		C9AE5EF7171C72AC00B54C88 /* book2.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5EF6171C72AC00B54C88 /* book2.png */; };
+		C9AE5EFC171C744A00B54C88 /* Model.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5EFA171C744A00B54C88 /* Model.xcdatamodeld */; };
+		C9AE5F02171C74DE00B54C88 /* NotesListController.m in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5F01171C74DE00B54C88 /* NotesListController.m */; };
+		C9AE5F05171C754B00B54C88 /* CoreDataTableController.m in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5F04171C754B00B54C88 /* CoreDataTableController.m */; };
+		C9AE5F08171C755F00B54C88 /* AddNoteController.m in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5F07171C755F00B54C88 /* AddNoteController.m */; };
+		C9AE5F0B171C756C00B54C88 /* EditNoteController.m in Sources */ = {isa = PBXBuildFile; fileRef = C9AE5F0A171C756C00B54C88 /* EditNoteController.m */; };
+		C9AE5F0D171C761900B54C88 /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C9AE5F0C171C761900B54C88 /* CoreData.framework */; };
+		C9AE5F0F171C761E00B54C88 /* MessageUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C9AE5F0E171C761E00B54C88 /* MessageUI.framework */; };
+		C9AE5F11171C98EF00B54C88 /* 57MC.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5F10171C98EF00B54C88 /* 57MC.png */; };
+		C9AE5F13171C98F300B54C88 /* 114MC.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5F12171C98F300B54C88 /* 114MC.png */; };
+		C9AE5F15171C98F900B54C88 /* 72MC.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5F14171C98F900B54C88 /* 72MC.png */; };
+		C9AE5F17171C98FC00B54C88 /* 144MC.png in Resources */ = {isa = PBXBuildFile; fileRef = C9AE5F16171C98FC00B54C88 /* 144MC.png */; };
+		C9B5904C21AF9C8800101021 /* PlannerMain.m in Sources */ = {isa = PBXBuildFile; fileRef = C9B5904B21AF9C8800101021 /* PlannerMain.m */; };
+		C9B5904F21AF9C9400101021 /* EditPlanner.m in Sources */ = {isa = PBXBuildFile; fileRef = C9B5904E21AF9C9400101021 /* EditPlanner.m */; };
+		C9B5906321B0313D00101021 /* GuideCell.m in Sources */ = {isa = PBXBuildFile; fileRef = C9B5906221B0313D00101021 /* GuideCell.m */; };
+		C9B5906621B0315300101021 /* SGMain.m in Sources */ = {isa = PBXBuildFile; fileRef = C9B5906521B0315300101021 /* SGMain.m */; };
+		C9B5906921B0315D00101021 /* SGList.m in Sources */ = {isa = PBXBuildFile; fileRef = C9B5906821B0315D00101021 /* SGList.m */; };
+		C9B5906C21B0316700101021 /* SGAdd.m in Sources */ = {isa = PBXBuildFile; fileRef = C9B5906B21B0316700101021 /* SGAdd.m */; };
+		C9B5906F21B0317200101021 /* SGEdit.m in Sources */ = {isa = PBXBuildFile; fileRef = C9B5906E21B0317200101021 /* SGEdit.m */; };
+		C9B5907A21B0339200101021 /* StudyGuide+CoreDataClass.m in Sources */ = {isa = PBXBuildFile; fileRef = C9B5907721B0339200101021 /* StudyGuide+CoreDataClass.m */; };
+		C9B5907B21B0339200101021 /* StudyGuide+CoreDataProperties.m in Sources */ = {isa = PBXBuildFile; fileRef = C9B5907921B0339200101021 /* StudyGuide+CoreDataProperties.m */; };
+		C9B5908121B19CD300101021 /* CustomListView.m in Sources */ = {isa = PBXBuildFile; fileRef = C9B5908021B19CD300101021 /* CustomListView.m */; };
+		C9B5908421B1A3A100101021 /* CustomCalculatorView.m in Sources */ = {isa = PBXBuildFile; fileRef = C9B5908321B1A3A100101021 /* CustomCalculatorView.m */; };
+		C9BDE6D7178B39260000C2C5 /* Planner.m in Sources */ = {isa = PBXBuildFile; fileRef = C9BDE6D6178B39260000C2C5 /* Planner.m */; };
+		C9BDE6E4178C50C20000C2C5 /* journal2.png in Resources */ = {isa = PBXBuildFile; fileRef = C9BDE6E3178C50C20000C2C5 /* journal2.png */; };
+		C9C716F417B3F58600634FF8 /* Common.m in Sources */ = {isa = PBXBuildFile; fileRef = C9C716F317B3F58600634FF8 /* Common.m */; };
+		C9C716F717B3F59D00634FF8 /* CustomBackground.m in Sources */ = {isa = PBXBuildFile; fileRef = C9C716F617B3F59D00634FF8 /* CustomBackground.m */; };
+		C9D25AA922975C3700211C71 /* MainSettings.m in Sources */ = {isa = PBXBuildFile; fileRef = C9D25AA822975C3700211C71 /* MainSettings.m */; };
+		C9E2AD491C61587000648C5D /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C9E2AD3D1C61587000648C5D /* StoreKit.framework */; };
+		C9F2682618E3391100DBAFDC /* MicroEcon iPadRet-01.png in Resources */ = {isa = PBXBuildFile; fileRef = C9F2682318E3391100DBAFDC /* MicroEcon iPadRet-01.png */; };
+		C9F2682718E3391100DBAFDC /* MicroEcon iPhoneNonRet-01.png in Resources */ = {isa = PBXBuildFile; fileRef = C9F2682418E3391100DBAFDC /* MicroEcon iPhoneNonRet-01.png */; };
+		C9F2682818E3391100DBAFDC /* MicroEcon iPhoneRet-01.png in Resources */ = {isa = PBXBuildFile; fileRef = C9F2682518E3391100DBAFDC /* MicroEcon iPhoneRet-01.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C939299521AB06D200AC9DBF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C948634F1D0AFF23004D126B /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		C94B55931C4F452000030438 /* PlannerCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PlannerCell.h; sourceTree = "<group>"; };
+		C94B55941C4F452000030438 /* PlannerCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PlannerCell.m; sourceTree = "<group>"; };
+		C94B55B01C506E9600030438 /* FormulaCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FormulaCell.h; sourceTree = "<group>"; };
+		C94B55B11C506E9600030438 /* FormulaCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FormulaCell.m; sourceTree = "<group>"; };
+		C94B55BF1C527CAB00030438 /* CalculatorCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CalculatorCell.h; sourceTree = "<group>"; };
+		C94B55C01C527CAB00030438 /* CalculatorCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CalculatorCell.m; sourceTree = "<group>"; };
+		C958CEB12294A31E0042A091 /* KTListView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = KTListView.h; sourceTree = "<group>"; };
+		C958CEB22294A31E0042A091 /* KTListView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = KTListView.m; sourceTree = "<group>"; };
+		C958CEB92294A35D0042A091 /* GraphListController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GraphListController.h; sourceTree = "<group>"; };
+		C958CEBA2294A35D0042A091 /* GraphListController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = GraphListController.m; sourceTree = "<group>"; };
+		C958CEBC2294A36D0042A091 /* DetailGraphController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DetailGraphController.h; sourceTree = "<group>"; };
+		C958CEBD2294A36D0042A091 /* DetailGraphController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DetailGraphController.m; sourceTree = "<group>"; };
+		C958CEBF2294A5150042A091 /* Notes+CoreDataClass.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Notes+CoreDataClass.h"; sourceTree = "<group>"; };
+		C958CEC02294A5150042A091 /* Notes+CoreDataClass.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "Notes+CoreDataClass.m"; sourceTree = "<group>"; };
+		C958CEC12294A5150042A091 /* Notes+CoreDataProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Notes+CoreDataProperties.h"; sourceTree = "<group>"; };
+		C958CEC22294A5150042A091 /* Notes+CoreDataProperties.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "Notes+CoreDataProperties.m"; sourceTree = "<group>"; };
+		C958CED022965A700042A091 /* InAppCommon.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = InAppCommon.h; sourceTree = "<group>"; };
+		C958CED122965A700042A091 /* InAppCommon.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = InAppCommon.m; sourceTree = "<group>"; };
+		C958CEDA22965AA40042A091 /* NoAdInApp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NoAdInApp.h; sourceTree = "<group>"; };
+		C958CEDB22965AA40042A091 /* NoAdInApp.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NoAdInApp.m; sourceTree = "<group>"; };
+		C958CEE322965AD00042A091 /* InAppController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = InAppController.h; sourceTree = "<group>"; };
+		C958CEE422965AD00042A091 /* InAppController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = InAppController.m; sourceTree = "<group>"; };
+		C95BAD752495C25D00A7A9FB /* GoogleMobileAds.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = GoogleMobileAds.framework; sourceTree = "<group>"; };
+		C95BAD7B2495C7D900A7A9FB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/MainStoryboard_iPhone.storyboard; sourceTree = "<group>"; };
+		C95BAD7C2495C7D900A7A9FB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/MainStoryboard_iPad.storyboard; sourceTree = "<group>"; };
+		C95BED981E35961100476A5B /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		C99877EE250A7428003DB1B7 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		C99877F1250A7688003DB1B7 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/MainStoryboard_iPhone.strings; sourceTree = "<group>"; };
+		C99877F2250A7688003DB1B7 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/MainStoryboard_iPad.strings; sourceTree = "<group>"; };
+		C99877F3250A7694003DB1B7 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
+		C99877F4250A769D003DB1B7 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		C99B0EEF1A1AA279000AF725 /* NoteCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NoteCell.h; sourceTree = "<group>"; };
+		C99B0EF01A1AA279000AF725 /* NoteCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NoteCell.m; sourceTree = "<group>"; };
+		C9AE5EB61717667800B54C88 /* MicroEcon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MicroEcon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C9AE5EB91717667800B54C88 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		C9AE5EBB1717667900B54C88 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		C9AE5EC11717667900B54C88 /* MicroEcon-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "MicroEcon-Info.plist"; sourceTree = "<group>"; };
+		C9AE5EC31717667900B54C88 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		C9AE5EC51717667900B54C88 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		C9AE5EC71717667900B54C88 /* MicroEcon-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MicroEcon-Prefix.pch"; sourceTree = "<group>"; };
+		C9AE5EC81717667900B54C88 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		C9AE5EC91717667900B54C88 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		C9AE5ECB1717667900B54C88 /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
+		C9AE5ECD1717667900B54C88 /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x.png"; sourceTree = "<group>"; };
+		C9AE5ECF1717667900B54C88 /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
+		C9AE5ED71717667900B54C88 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		C9AE5ED81717667900B54C88 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		C9AE5EE11718558C00B54C88 /* FormulaListController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FormulaListController.h; sourceTree = "<group>"; };
+		C9AE5EE21718558C00B54C88 /* FormulaListController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FormulaListController.m; sourceTree = "<group>"; };
+		C9AE5EE41718559E00B54C88 /* DetailFormulaController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DetailFormulaController.h; sourceTree = "<group>"; };
+		C9AE5EE51718559E00B54C88 /* DetailFormulaController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DetailFormulaController.m; sourceTree = "<group>"; };
+		C9AE5EE7171855E300B54C88 /* CalculatorListController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CalculatorListController.h; sourceTree = "<group>"; };
+		C9AE5EE8171855E300B54C88 /* CalculatorListController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CalculatorListController.m; sourceTree = "<group>"; };
+		C9AE5EEA171855F300B54C88 /* DetailCalculatorController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DetailCalculatorController.h; sourceTree = "<group>"; };
+		C9AE5EEB171855F300B54C88 /* DetailCalculatorController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DetailCalculatorController.m; sourceTree = "<group>"; };
+		C9AE5EEE171C6FD200B54C88 /* leftArrow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = leftArrow.png; sourceTree = "<group>"; };
+		C9AE5EEF171C6FD200B54C88 /* rightArrow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = rightArrow.png; sourceTree = "<group>"; };
+		C9AE5EF2171C724100B54C88 /* Calculator.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Calculator.png; sourceTree = "<group>"; };
+		C9AE5EF4171C729000B54C88 /* paper3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = paper3.png; sourceTree = "<group>"; };
+		C9AE5EF6171C72AC00B54C88 /* book2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = book2.png; sourceTree = "<group>"; };
+		C9AE5EFB171C744A00B54C88 /* Model.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Model.xcdatamodel; sourceTree = "<group>"; };
+		C9AE5F00171C74DE00B54C88 /* NotesListController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NotesListController.h; sourceTree = "<group>"; };
+		C9AE5F01171C74DE00B54C88 /* NotesListController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NotesListController.m; sourceTree = "<group>"; };
+		C9AE5F03171C754B00B54C88 /* CoreDataTableController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = CoreDataTableController.h; path = ../CoreDataTableController.h; sourceTree = "<group>"; };
+		C9AE5F04171C754B00B54C88 /* CoreDataTableController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = CoreDataTableController.m; path = ../CoreDataTableController.m; sourceTree = "<group>"; };
+		C9AE5F06171C755F00B54C88 /* AddNoteController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AddNoteController.h; sourceTree = "<group>"; };
+		C9AE5F07171C755F00B54C88 /* AddNoteController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AddNoteController.m; sourceTree = "<group>"; };
+		C9AE5F09171C756C00B54C88 /* EditNoteController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EditNoteController.h; sourceTree = "<group>"; };
+		C9AE5F0A171C756C00B54C88 /* EditNoteController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EditNoteController.m; sourceTree = "<group>"; };
+		C9AE5F0C171C761900B54C88 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
+		C9AE5F0E171C761E00B54C88 /* MessageUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MessageUI.framework; path = System/Library/Frameworks/MessageUI.framework; sourceTree = SDKROOT; };
+		C9AE5F10171C98EF00B54C88 /* 57MC.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = 57MC.png; path = ../57MC.png; sourceTree = "<group>"; };
+		C9AE5F12171C98F300B54C88 /* 114MC.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = 114MC.png; path = ../114MC.png; sourceTree = "<group>"; };
+		C9AE5F14171C98F900B54C88 /* 72MC.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = 72MC.png; path = ../72MC.png; sourceTree = "<group>"; };
+		C9AE5F16171C98FC00B54C88 /* 144MC.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = 144MC.png; path = ../144MC.png; sourceTree = "<group>"; };
+		C9B5904A21AF9C8800101021 /* PlannerMain.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PlannerMain.h; sourceTree = "<group>"; };
+		C9B5904B21AF9C8800101021 /* PlannerMain.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PlannerMain.m; sourceTree = "<group>"; };
+		C9B5904D21AF9C9400101021 /* EditPlanner.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = EditPlanner.h; sourceTree = "<group>"; };
+		C9B5904E21AF9C9400101021 /* EditPlanner.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = EditPlanner.m; sourceTree = "<group>"; };
+		C9B5906121B0313D00101021 /* GuideCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GuideCell.h; sourceTree = "<group>"; };
+		C9B5906221B0313D00101021 /* GuideCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = GuideCell.m; sourceTree = "<group>"; };
+		C9B5906421B0315300101021 /* SGMain.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SGMain.h; sourceTree = "<group>"; };
+		C9B5906521B0315300101021 /* SGMain.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SGMain.m; sourceTree = "<group>"; };
+		C9B5906721B0315D00101021 /* SGList.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SGList.h; sourceTree = "<group>"; };
+		C9B5906821B0315D00101021 /* SGList.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SGList.m; sourceTree = "<group>"; };
+		C9B5906A21B0316700101021 /* SGAdd.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SGAdd.h; sourceTree = "<group>"; };
+		C9B5906B21B0316700101021 /* SGAdd.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SGAdd.m; sourceTree = "<group>"; };
+		C9B5906D21B0317200101021 /* SGEdit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SGEdit.h; sourceTree = "<group>"; };
+		C9B5906E21B0317200101021 /* SGEdit.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SGEdit.m; sourceTree = "<group>"; };
+		C9B5907621B0339200101021 /* StudyGuide+CoreDataClass.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "StudyGuide+CoreDataClass.h"; sourceTree = "<group>"; };
+		C9B5907721B0339200101021 /* StudyGuide+CoreDataClass.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "StudyGuide+CoreDataClass.m"; sourceTree = "<group>"; };
+		C9B5907821B0339200101021 /* StudyGuide+CoreDataProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "StudyGuide+CoreDataProperties.h"; sourceTree = "<group>"; };
+		C9B5907921B0339200101021 /* StudyGuide+CoreDataProperties.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "StudyGuide+CoreDataProperties.m"; sourceTree = "<group>"; };
+		C9B5907F21B19CD300101021 /* CustomListView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CustomListView.h; sourceTree = "<group>"; };
+		C9B5908021B19CD300101021 /* CustomListView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CustomListView.m; sourceTree = "<group>"; };
+		C9B5908221B1A3A100101021 /* CustomCalculatorView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CustomCalculatorView.h; sourceTree = "<group>"; };
+		C9B5908321B1A3A100101021 /* CustomCalculatorView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CustomCalculatorView.m; sourceTree = "<group>"; };
+		C9BDE6C7178B37000000C2C5 /* Model 2.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = "Model 2.xcdatamodel"; sourceTree = "<group>"; };
+		C9BDE6D5178B39260000C2C5 /* Planner.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Planner.h; sourceTree = "<group>"; };
+		C9BDE6D6178B39260000C2C5 /* Planner.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Planner.m; sourceTree = "<group>"; };
+		C9BDE6E3178C50C20000C2C5 /* journal2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = journal2.png; sourceTree = "<group>"; };
+		C9C716F217B3F58600634FF8 /* Common.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Common.h; sourceTree = "<group>"; };
+		C9C716F317B3F58600634FF8 /* Common.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Common.m; sourceTree = "<group>"; };
+		C9C716F517B3F59D00634FF8 /* CustomBackground.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CustomBackground.h; sourceTree = "<group>"; };
+		C9C716F617B3F59D00634FF8 /* CustomBackground.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CustomBackground.m; sourceTree = "<group>"; };
+		C9D25AA722975C3700211C71 /* MainSettings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MainSettings.h; sourceTree = "<group>"; };
+		C9D25AA822975C3700211C71 /* MainSettings.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MainSettings.m; sourceTree = "<group>"; };
+		C9E2AD3D1C61587000648C5D /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		C9F2682318E3391100DBAFDC /* MicroEcon iPadRet-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "MicroEcon iPadRet-01.png"; sourceTree = "<group>"; };
+		C9F2682418E3391100DBAFDC /* MicroEcon iPhoneNonRet-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "MicroEcon iPhoneNonRet-01.png"; sourceTree = "<group>"; };
+		C9F2682518E3391100DBAFDC /* MicroEcon iPhoneRet-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "MicroEcon iPhoneRet-01.png"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C9AE5EB31717667800B54C88 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C95BED991E35961100476A5B /* QuartzCore.framework in Frameworks */,
+				C9E2AD491C61587000648C5D /* StoreKit.framework in Frameworks */,
+				C9AE5F0F171C761E00B54C88 /* MessageUI.framework in Frameworks */,
+				C9AE5F0D171C761900B54C88 /* CoreData.framework in Frameworks */,
+				C9AE5EBA1717667900B54C88 /* UIKit.framework in Frameworks */,
+				C95BAD762495C25D00A7A9FB /* GoogleMobileAds.framework in Frameworks */,
+				C9AE5EBC1717667900B54C88 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C958CEAF2294A2F00042A091 /* Key Terms Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				C958CEB12294A31E0042A091 /* KTListView.h */,
+				C958CEB22294A31E0042A091 /* KTListView.m */,
+			);
+			name = "Key Terms Controllers";
+			sourceTree = "<group>";
+		};
+		C958CEB02294A2FA0042A091 /* Graph Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				C958CEB92294A35D0042A091 /* GraphListController.h */,
+				C958CEBA2294A35D0042A091 /* GraphListController.m */,
+				C958CEBC2294A36D0042A091 /* DetailGraphController.h */,
+				C958CEBD2294A36D0042A091 /* DetailGraphController.m */,
+			);
+			name = "Graph Controllers";
+			sourceTree = "<group>";
+		};
+		C958CECF22965A600042A091 /* In App Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				C958CED022965A700042A091 /* InAppCommon.h */,
+				C958CED122965A700042A091 /* InAppCommon.m */,
+				C958CEDA22965AA40042A091 /* NoAdInApp.h */,
+				C958CEDB22965AA40042A091 /* NoAdInApp.m */,
+				C958CEE322965AD00042A091 /* InAppController.h */,
+				C958CEE422965AD00042A091 /* InAppController.m */,
+				C9D25AA722975C3700211C71 /* MainSettings.h */,
+				C9D25AA822975C3700211C71 /* MainSettings.m */,
+			);
+			name = "In App Controllers";
+			sourceTree = "<group>";
+		};
+		C982594E177BA660005F7823 /* Planner Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				C9B5904A21AF9C8800101021 /* PlannerMain.h */,
+				C9B5904B21AF9C8800101021 /* PlannerMain.m */,
+				C9B5904D21AF9C9400101021 /* EditPlanner.h */,
+				C9B5904E21AF9C9400101021 /* EditPlanner.m */,
+				C94B55931C4F452000030438 /* PlannerCell.h */,
+				C94B55941C4F452000030438 /* PlannerCell.m */,
+			);
+			name = "Planner Controllers";
+			sourceTree = "<group>";
+		};
+		C9AE5EAD1717667800B54C88 = {
+			isa = PBXGroup;
+			children = (
+				C9AE5EBF1717667900B54C88 /* MicroEcon */,
+				C9AE5EED171C6FBD00B54C88 /* Images */,
+				C9AE5EB81717667800B54C88 /* Frameworks */,
+				C9AE5EB71717667800B54C88 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C9AE5EB71717667800B54C88 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C9AE5EB61717667800B54C88 /* MicroEcon.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C9AE5EB81717667800B54C88 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C95BAD752495C25D00A7A9FB /* GoogleMobileAds.framework */,
+				C95BED981E35961100476A5B /* QuartzCore.framework */,
+				C9E2AD3D1C61587000648C5D /* StoreKit.framework */,
+				C9AE5F0E171C761E00B54C88 /* MessageUI.framework */,
+				C9AE5F0C171C761900B54C88 /* CoreData.framework */,
+				C9AE5EB91717667800B54C88 /* UIKit.framework */,
+				C9AE5EBB1717667900B54C88 /* Foundation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C9AE5EBF1717667900B54C88 /* MicroEcon */ = {
+			isa = PBXGroup;
+			children = (
+				C958CECF22965A600042A091 /* In App Controllers */,
+				C958CEB02294A2FA0042A091 /* Graph Controllers */,
+				C958CEAF2294A2F00042A091 /* Key Terms Controllers */,
+				C9B5905021AF9D4400101021 /* Study Guide Controllers */,
+				C9C716F117B3F57600634FF8 /* Custom View */,
+				C982594E177BA660005F7823 /* Planner Controllers */,
+				C9AE5EF9171C743800B54C88 /* Model Controllers */,
+				C9AE5EF8171C742B00B54C88 /* Notes Controllers */,
+				C9AE5EE01718556600B54C88 /* Formulas */,
+				C9AE5EDF1718555300B54C88 /* Calculators */,
+				C9AE5ED11717667900B54C88 /* MainStoryboard_iPhone.storyboard */,
+				C9AE5ED41717667900B54C88 /* MainStoryboard_iPad.storyboard */,
+				C9AE5EC81717667900B54C88 /* AppDelegate.h */,
+				C9AE5EC91717667900B54C88 /* AppDelegate.m */,
+				C9AE5F03171C754B00B54C88 /* CoreDataTableController.h */,
+				C9AE5F04171C754B00B54C88 /* CoreDataTableController.m */,
+				C948634F1D0AFF23004D126B /* Images.xcassets */,
+				C9AE5EC01717667900B54C88 /* Supporting Files */,
+			);
+			path = MicroEcon;
+			sourceTree = "<group>";
+		};
+		C9AE5EC01717667900B54C88 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				C9AE5ED71717667900B54C88 /* ViewController.h */,
+				C9AE5ED81717667900B54C88 /* ViewController.m */,
+				C9AE5EC11717667900B54C88 /* MicroEcon-Info.plist */,
+				C9AE5EC21717667900B54C88 /* InfoPlist.strings */,
+				C9AE5EC51717667900B54C88 /* main.m */,
+				C9AE5EC71717667900B54C88 /* MicroEcon-Prefix.pch */,
+				C9AE5ECB1717667900B54C88 /* Default.png */,
+				C9AE5ECD1717667900B54C88 /* Default@2x.png */,
+				C9AE5ECF1717667900B54C88 /* Default-568h@2x.png */,
+				C939299521AB06D200AC9DBF /* LaunchScreen.storyboard */,
+				C99877EF250A7428003DB1B7 /* Localizable.strings */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		C9AE5EDF1718555300B54C88 /* Calculators */ = {
+			isa = PBXGroup;
+			children = (
+				C9AE5EE7171855E300B54C88 /* CalculatorListController.h */,
+				C9AE5EE8171855E300B54C88 /* CalculatorListController.m */,
+				C9AE5EEA171855F300B54C88 /* DetailCalculatorController.h */,
+				C9AE5EEB171855F300B54C88 /* DetailCalculatorController.m */,
+				C94B55BF1C527CAB00030438 /* CalculatorCell.h */,
+				C94B55C01C527CAB00030438 /* CalculatorCell.m */,
+			);
+			name = Calculators;
+			sourceTree = "<group>";
+		};
+		C9AE5EE01718556600B54C88 /* Formulas */ = {
+			isa = PBXGroup;
+			children = (
+				C9AE5EE11718558C00B54C88 /* FormulaListController.h */,
+				C9AE5EE21718558C00B54C88 /* FormulaListController.m */,
+				C9AE5EE41718559E00B54C88 /* DetailFormulaController.h */,
+				C9AE5EE51718559E00B54C88 /* DetailFormulaController.m */,
+				C94B55B01C506E9600030438 /* FormulaCell.h */,
+				C94B55B11C506E9600030438 /* FormulaCell.m */,
+			);
+			name = Formulas;
+			sourceTree = "<group>";
+		};
+		C9AE5EED171C6FBD00B54C88 /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				C9F2682318E3391100DBAFDC /* MicroEcon iPadRet-01.png */,
+				C9F2682418E3391100DBAFDC /* MicroEcon iPhoneNonRet-01.png */,
+				C9F2682518E3391100DBAFDC /* MicroEcon iPhoneRet-01.png */,
+				C9BDE6E3178C50C20000C2C5 /* journal2.png */,
+				C9AE5F16171C98FC00B54C88 /* 144MC.png */,
+				C9AE5F14171C98F900B54C88 /* 72MC.png */,
+				C9AE5F12171C98F300B54C88 /* 114MC.png */,
+				C9AE5F10171C98EF00B54C88 /* 57MC.png */,
+				C9AE5EF2171C724100B54C88 /* Calculator.png */,
+				C9AE5EF6171C72AC00B54C88 /* book2.png */,
+				C9AE5EF4171C729000B54C88 /* paper3.png */,
+				C9AE5EEE171C6FD200B54C88 /* leftArrow.png */,
+				C9AE5EEF171C6FD200B54C88 /* rightArrow.png */,
+			);
+			name = Images;
+			path = MicroEcon;
+			sourceTree = "<group>";
+		};
+		C9AE5EF8171C742B00B54C88 /* Notes Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				C9AE5F00171C74DE00B54C88 /* NotesListController.h */,
+				C9AE5F01171C74DE00B54C88 /* NotesListController.m */,
+				C9AE5F06171C755F00B54C88 /* AddNoteController.h */,
+				C9AE5F07171C755F00B54C88 /* AddNoteController.m */,
+				C9AE5F09171C756C00B54C88 /* EditNoteController.h */,
+				C9AE5F0A171C756C00B54C88 /* EditNoteController.m */,
+				C99B0EEF1A1AA279000AF725 /* NoteCell.h */,
+				C99B0EF01A1AA279000AF725 /* NoteCell.m */,
+			);
+			name = "Notes Controllers";
+			sourceTree = "<group>";
+		};
+		C9AE5EF9171C743800B54C88 /* Model Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				C9AE5EFA171C744A00B54C88 /* Model.xcdatamodeld */,
+				C9BDE6D5178B39260000C2C5 /* Planner.h */,
+				C9BDE6D6178B39260000C2C5 /* Planner.m */,
+				C958CEBF2294A5150042A091 /* Notes+CoreDataClass.h */,
+				C958CEC02294A5150042A091 /* Notes+CoreDataClass.m */,
+				C958CEC12294A5150042A091 /* Notes+CoreDataProperties.h */,
+				C958CEC22294A5150042A091 /* Notes+CoreDataProperties.m */,
+				C9B5907621B0339200101021 /* StudyGuide+CoreDataClass.h */,
+				C9B5907721B0339200101021 /* StudyGuide+CoreDataClass.m */,
+				C9B5907821B0339200101021 /* StudyGuide+CoreDataProperties.h */,
+				C9B5907921B0339200101021 /* StudyGuide+CoreDataProperties.m */,
+			);
+			name = "Model Controllers";
+			sourceTree = "<group>";
+		};
+		C9B5905021AF9D4400101021 /* Study Guide Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				C9B5906421B0315300101021 /* SGMain.h */,
+				C9B5906521B0315300101021 /* SGMain.m */,
+				C9B5906721B0315D00101021 /* SGList.h */,
+				C9B5906821B0315D00101021 /* SGList.m */,
+				C9B5906A21B0316700101021 /* SGAdd.h */,
+				C9B5906B21B0316700101021 /* SGAdd.m */,
+				C9B5906D21B0317200101021 /* SGEdit.h */,
+				C9B5906E21B0317200101021 /* SGEdit.m */,
+				C9B5906121B0313D00101021 /* GuideCell.h */,
+				C9B5906221B0313D00101021 /* GuideCell.m */,
+			);
+			name = "Study Guide Controllers";
+			sourceTree = "<group>";
+		};
+		C9C716F117B3F57600634FF8 /* Custom View */ = {
+			isa = PBXGroup;
+			children = (
+				C9C716F217B3F58600634FF8 /* Common.h */,
+				C9C716F317B3F58600634FF8 /* Common.m */,
+				C9C716F517B3F59D00634FF8 /* CustomBackground.h */,
+				C9C716F617B3F59D00634FF8 /* CustomBackground.m */,
+				C9B5907F21B19CD300101021 /* CustomListView.h */,
+				C9B5908021B19CD300101021 /* CustomListView.m */,
+				C9B5908221B1A3A100101021 /* CustomCalculatorView.h */,
+				C9B5908321B1A3A100101021 /* CustomCalculatorView.m */,
+			);
+			name = "Custom View";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C9AE5EB51717667800B54C88 /* MicroEcon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C9AE5EDC1717667900B54C88 /* Build configuration list for PBXNativeTarget "MicroEcon" */;
+			buildPhases = (
+				C9AE5EB21717667800B54C88 /* Sources */,
+				C9AE5EB31717667800B54C88 /* Frameworks */,
+				C9AE5EB41717667800B54C88 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MicroEcon;
+			productName = MicroEcon;
+			productReference = C9AE5EB61717667800B54C88 /* MicroEcon.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C9AE5EAE1717667800B54C88 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1230;
+				ORGANIZATIONNAME = "Spade Apps, LLC";
+				TargetAttributes = {
+					C9AE5EB51717667800B54C88 = {
+						DevelopmentTeam = UXYNMJQG39;
+					};
+				};
+			};
+			buildConfigurationList = C9AE5EB11717667800B54C88 /* Build configuration list for PBXProject "MicroEcon" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				es,
+			);
+			mainGroup = C9AE5EAD1717667800B54C88;
+			productRefGroup = C9AE5EB71717667800B54C88 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C9AE5EB51717667800B54C88 /* MicroEcon */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C9AE5EB41717667800B54C88 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C9F2682818E3391100DBAFDC /* MicroEcon iPhoneRet-01.png in Resources */,
+				C94863501D0AFF23004D126B /* Images.xcassets in Resources */,
+				C9AE5EC41717667900B54C88 /* InfoPlist.strings in Resources */,
+				C9AE5ECC1717667900B54C88 /* Default.png in Resources */,
+				C9AE5ECE1717667900B54C88 /* Default@2x.png in Resources */,
+				C9AE5ED01717667900B54C88 /* Default-568h@2x.png in Resources */,
+				C9AE5ED31717667900B54C88 /* MainStoryboard_iPhone.storyboard in Resources */,
+				C9AE5ED61717667900B54C88 /* MainStoryboard_iPad.storyboard in Resources */,
+				C9AE5EF0171C6FD200B54C88 /* leftArrow.png in Resources */,
+				C9AE5EF1171C6FD200B54C88 /* rightArrow.png in Resources */,
+				C9AE5EF3171C724100B54C88 /* Calculator.png in Resources */,
+				C9AE5EF5171C729000B54C88 /* paper3.png in Resources */,
+				C9AE5EF7171C72AC00B54C88 /* book2.png in Resources */,
+				C99877ED250A7428003DB1B7 /* Localizable.strings in Resources */,
+				C9F2682618E3391100DBAFDC /* MicroEcon iPadRet-01.png in Resources */,
+				C9AE5F11171C98EF00B54C88 /* 57MC.png in Resources */,
+				C9AE5F13171C98F300B54C88 /* 114MC.png in Resources */,
+				C9F2682718E3391100DBAFDC /* MicroEcon iPhoneNonRet-01.png in Resources */,
+				C9AE5F15171C98F900B54C88 /* 72MC.png in Resources */,
+				C939299621AB06D200AC9DBF /* LaunchScreen.storyboard in Resources */,
+				C9AE5F17171C98FC00B54C88 /* 144MC.png in Resources */,
+				C9BDE6E4178C50C20000C2C5 /* journal2.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C9AE5EB21717667800B54C88 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C9B5907A21B0339200101021 /* StudyGuide+CoreDataClass.m in Sources */,
+				C9AE5EC61717667900B54C88 /* main.m in Sources */,
+				C9AE5ECA1717667900B54C88 /* AppDelegate.m in Sources */,
+				C9B5906621B0315300101021 /* SGMain.m in Sources */,
+				C9AE5ED91717667900B54C88 /* ViewController.m in Sources */,
+				C9AE5EE31718558C00B54C88 /* FormulaListController.m in Sources */,
+				C9AE5EE61718559E00B54C88 /* DetailFormulaController.m in Sources */,
+				C9AE5EE9171855E300B54C88 /* CalculatorListController.m in Sources */,
+				C9AE5EEC171855F300B54C88 /* DetailCalculatorController.m in Sources */,
+				C958CED222965A700042A091 /* InAppCommon.m in Sources */,
+				C9AE5EFC171C744A00B54C88 /* Model.xcdatamodeld in Sources */,
+				C9AE5F02171C74DE00B54C88 /* NotesListController.m in Sources */,
+				C958CEDC22965AA40042A091 /* NoAdInApp.m in Sources */,
+				C9AE5F05171C754B00B54C88 /* CoreDataTableController.m in Sources */,
+				C9B5908121B19CD300101021 /* CustomListView.m in Sources */,
+				C958CEC32294A5150042A091 /* Notes+CoreDataClass.m in Sources */,
+				C9AE5F08171C755F00B54C88 /* AddNoteController.m in Sources */,
+				C9AE5F0B171C756C00B54C88 /* EditNoteController.m in Sources */,
+				C9B5906C21B0316700101021 /* SGAdd.m in Sources */,
+				C9B5904C21AF9C8800101021 /* PlannerMain.m in Sources */,
+				C958CEE522965AD00042A091 /* InAppController.m in Sources */,
+				C94B55C11C527CAB00030438 /* CalculatorCell.m in Sources */,
+				C9BDE6D7178B39260000C2C5 /* Planner.m in Sources */,
+				C94B55B21C506E9600030438 /* FormulaCell.m in Sources */,
+				C9B5906921B0315D00101021 /* SGList.m in Sources */,
+				C9C716F417B3F58600634FF8 /* Common.m in Sources */,
+				C94B55951C4F452000030438 /* PlannerCell.m in Sources */,
+				C99B0EF11A1AA279000AF725 /* NoteCell.m in Sources */,
+				C9B5906F21B0317200101021 /* SGEdit.m in Sources */,
+				C9B5906321B0313D00101021 /* GuideCell.m in Sources */,
+				C9C716F717B3F59D00634FF8 /* CustomBackground.m in Sources */,
+				C9B5904F21AF9C9400101021 /* EditPlanner.m in Sources */,
+				C958CEB32294A31E0042A091 /* KTListView.m in Sources */,
+				C958CEBB2294A35D0042A091 /* GraphListController.m in Sources */,
+				C958CEC42294A5150042A091 /* Notes+CoreDataProperties.m in Sources */,
+				C958CEBE2294A36D0042A091 /* DetailGraphController.m in Sources */,
+				C9D25AA922975C3700211C71 /* MainSettings.m in Sources */,
+				C9B5907B21B0339200101021 /* StudyGuide+CoreDataProperties.m in Sources */,
+				C9B5908421B1A3A100101021 /* CustomCalculatorView.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		C99877EF250A7428003DB1B7 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C99877EE250A7428003DB1B7 /* en */,
+				C99877F3250A7694003DB1B7 /* es */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		C9AE5EC21717667900B54C88 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C9AE5EC31717667900B54C88 /* en */,
+				C99877F4250A769D003DB1B7 /* es */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		C9AE5ED11717667900B54C88 /* MainStoryboard_iPhone.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C95BAD7B2495C7D900A7A9FB /* Base */,
+				C99877F1250A7688003DB1B7 /* es */,
+			);
+			name = MainStoryboard_iPhone.storyboard;
+			sourceTree = "<group>";
+		};
+		C9AE5ED41717667900B54C88 /* MainStoryboard_iPad.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C95BAD7C2495C7D900A7A9FB /* Base */,
+				C99877F2250A7688003DB1B7 /* es */,
+			);
+			name = MainStoryboard_iPad.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C9AE5EDA1717667900B54C88 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C9AE5EDB1717667900B54C88 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C9AE5EDD1717667900B54C88 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 7.0;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "MicroEcon/MicroEcon-Prefix.pch";
+				INFOPLIST_FILE = "MicroEcon/MicroEcon-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 7.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = "Spade-Apps.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE = "";
+				WRAPPER_EXTENSION = app;
+			};
+			name = Debug;
+		};
+		C9AE5EDE1717667900B54C88 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 7.0;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "MicroEcon/MicroEcon-Prefix.pch";
+				INFOPLIST_FILE = "MicroEcon/MicroEcon-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 7.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = "Spade-Apps.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE = "";
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "";
+				WRAPPER_EXTENSION = app;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C9AE5EB11717667800B54C88 /* Build configuration list for PBXProject "MicroEcon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9AE5EDA1717667900B54C88 /* Debug */,
+				C9AE5EDB1717667900B54C88 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C9AE5EDC1717667900B54C88 /* Build configuration list for PBXNativeTarget "MicroEcon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9AE5EDD1717667900B54C88 /* Debug */,
+				C9AE5EDE1717667900B54C88 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C9AE5EFA171C744A00B54C88 /* Model.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C9BDE6C7178B37000000C2C5 /* Model 2.xcdatamodel */,
+				C9AE5EFB171C744A00B54C88 /* Model.xcdatamodel */,
+			);
+			currentVersion = C9BDE6C7178B37000000C2C5 /* Model 2.xcdatamodel */;
+			path = Model.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C9AE5EAE1717667800B54C88 /* Project object */;
+}
